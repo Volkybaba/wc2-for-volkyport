@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Wing Commander II.sh</path>
+    <name>Wing Commander II</name>
+    <image>./wc2/wc2.png</image>
+    <desc>Wing Commander II: Vengeance of the Kilrathi (1991). Native aarch64 SDL2 source port. Game data not included.</desc>
+    <releasedate>1991</releasedate>
+    <developer>Origin Systems</developer>
+    <publisher>Origin Systems</publisher>
+    <genre>Space Combat Sim</genre>
+  </game>
+</gameList>

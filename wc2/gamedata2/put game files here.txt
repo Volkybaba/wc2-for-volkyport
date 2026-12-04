@@ -1,0 +1,4 @@
+Put your Wing Commander II game files here.
+Copy the GAMEDAT contents of your own Wing Commander II (1991) into this folder.
+The launcher copies the wc2-volky binary here on each launch.
+Do NOT delete this folder.
