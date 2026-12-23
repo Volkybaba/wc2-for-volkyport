@@ -2,6 +2,8 @@
 
 # Wing Commander II
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander II: Vengeance of the Kilrathi (1991) — yerel aarch64 SDL2 kaynak portu (wc2-volky). Oyun dosyalari pakete DAHIL DEGILDIR — kendi yasal kopyanizi kullanmalisiniz.
